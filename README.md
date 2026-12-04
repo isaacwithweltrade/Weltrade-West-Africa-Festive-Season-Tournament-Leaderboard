@@ -1,6 +1,6 @@
 # Weltrade West Africa – Festive Season Tournament — Leaderboard
 
-Public leaderboard: https://isaacwithweltrade.github.io/Weltrade-West-Africa-IB-Champions-League-Leaderboard/
+Public leaderboard: https://isaacwithweltrade.github.io/Weltrade-West-Africa-Festive-Season-Tournament-Leaderboard/
 
 | File | Who uses it | What it does |
 |---|---|---|
@@ -70,7 +70,7 @@ Requesting formal approval to launch the Weltrade West Africa – Festive Season
 - **Eligibility:** Open to all active Weltrade Introducing Brokers (IBs) registered and operating in Nigeria and Ghana. All partners on sponsorship deals and exclusive contracts are excluded.
 - **Public Leaderboard:** Hosted on GitHub Pages (updated daily at 12:00 PM WAT).
 - **Privacy & Visibility:** To protect partner privacy, the leaderboard displays only Rank, Affiliate ID, the 4 KPI Scores, and Total Score. No personal details, client names, or raw dollar volumes are exposed publicly.
-- **Link:** https://isaacwithweltrade.github.io/Weltrade-West-Africa-IB-Champions-League-Leaderboard/
+- **Link:** https://isaacwithweltrade.github.io/Weltrade-West-Africa-Festive-Season-Tournament-Leaderboard/
 
 ## 3. Scoring Model (Out of 100 Points)
 
