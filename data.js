@@ -5,7 +5,7 @@
  *  PUBLIC FILE: it contains only ranks, Affiliate IDs and points.
  *  Never add client names, personal details or raw dollar figures here.
  *
- *  Before the first update (9 Dec 2026) the list is empty and the page
+ *  Before the first update (10 Dec 2026) the list is empty and the page
  *  shows a "first update coming" message. Preview with sample rows by
  *  opening index.html?demo=1
  */
